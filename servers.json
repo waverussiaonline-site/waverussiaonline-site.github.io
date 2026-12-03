@@ -1,16 +1,9 @@
 [
     {
-      "color": "00FF00",
-      "dopname": "",
-      "maxonline": 1000,
-      "name": "SENTRIUM",
-      "online": 0
-    },
-    {
-      "color": "ffFFFF",
-      "dopname": "",
-      "maxonline": 0,
-      "name": "TEST",
-      "online": 0
+      "color": "F9AE39",
+      "dopname": "test",
+      "maxonline": 100,
+      "name": "OREL",
+      "online": 1
     }
 ]
